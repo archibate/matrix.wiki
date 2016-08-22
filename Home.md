@@ -1,2 +1,2 @@
-## Welcome to the matrix wiki!
-### This is my first OS project on GitHub.
+## Welcome to the Matrix wiki!
+Matrix is an Operating System running on i386 PC.
